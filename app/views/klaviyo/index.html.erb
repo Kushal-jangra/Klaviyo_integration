@@ -1,0 +1,11 @@
+<h2>Create New Profile</h2>
+
+<%= form_with url: klaviyo_create_profile_path, method: :post do %>
+  <%= submit_tag "Send to Klaviyo" %>
+<% end %>
+
+<% if flash[:notice] %>
+  <p style="color: green;"><%= flash[:notice] %></p>
+<% elsif flash[:alert] %>
+  <p style="color: red;"><%= flash[:alert] %></p>
+<% end %>
